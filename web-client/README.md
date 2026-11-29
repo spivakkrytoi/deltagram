@@ -42,7 +42,13 @@ npm install
 ## Состояние сборки
 
 Веб-клиент содержит только брендинг DeltaGram и два обязательных патча
-подключения (RSA-ключ сервера и same-origin WebSocket). Дополнительные
+подключения (RSA-ключ сервера и same-origin WebSocket).
+
+Иконки (favicon, PWA 192/512, maskable, apple-touch, логотип в центре QR)
+сгенерированы из launcher-иконки APK: фон `#000`, foreground
+`res/KKv.png` из `DeltaGram-dg15`. Мастер лежит в
+`assets/deltagram-app-icon.png`; при обновлении иконки в APK достаточно
+перегенерировать PNG/SVG из него. Дополнительные
 функции (обводки аватарок, баннеры профиля, страница Settings → DeltaGram,
 масштаб интерфейса, iOS-стекло) удалены — оставлена ванильная вёрстка
 Telegram Web A.
